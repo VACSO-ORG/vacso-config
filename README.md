@@ -1,10 +1,13 @@
 # vacso-config
 
-Shared configuration presets for all VACSO repos.
+Shared configuration presets for [VACSO](https://github.com/VACSO-ORG) repos — automated dependency updates, commit conventions, and CI defaults.
+
+> **VACSO** — sustainable materials company. Green steel R&D, AI operations, brand portfolio.
+> See the [organisation profile](https://github.com/VACSO-ORG) for context.
 
 ## Renovate
 
-All repos extend this preset by setting their `renovate.json` to:
+All VACSO repos extend this preset by setting their `renovate.json` to:
 
 ```json
 {
@@ -15,8 +18,8 @@ All repos extend this preset by setting their `renovate.json` to:
 
 ### What the preset does
 
-- Runs on weekends
-- Auto-merges patch and minor updates
+- Runs on weekends to keep weekday CI quiet
+- Auto-merges patch and minor updates that pass CI
 - Groups major updates for manual review
 - Uses `bump` range strategy
-- Adds `dependencies` label to PRs
+- Adds a `dependencies` label to every PR
